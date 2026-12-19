@@ -74,7 +74,6 @@ body{
   background:linear-gradient(90deg,#fff,#ffc93c);
   -webkit-background-clip:text;background-clip:text;color:transparent;
   white-space:nowrap}
-/* 3 Creative Motive Tags under brand name */
 .brand-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}
 .tag{font-size:.6rem;font-weight:800;padding:2px 8px;border-radius:50px;
   letter-spacing:.3px;border:1px solid;white-space:nowrap;
@@ -231,6 +230,38 @@ footer .disclaimer{max-width:800px;margin:0 auto 10px;font-size:.72rem;
   line-height:1.6;color:#6b7794}
 footer .brand-f{font-weight:800;color:#ffc93c;letter-spacing:.5px;margin-bottom:6px}
 
+/* ---------- Agency Credit ---------- */
+.agency-credit{
+  display:inline-flex;align-items:center;gap:8px;
+  margin:14px auto 12px;padding:8px 18px;
+  border-radius:50px;
+  background:rgba(255,201,60,.08);
+  border:1px solid rgba(255,201,60,.35);
+  text-decoration:none;
+  font-weight:800;font-size:.78rem;letter-spacing:.6px;
+  transition:.25s ease;
+  position:relative;overflow:hidden;
+}
+.agency-credit:hover{
+  transform:translateY(-2px);
+  background:rgba(255,201,60,.16);
+  border-color:rgba(255,201,60,.75);
+  box-shadow:0 6px 24px rgba(255,201,60,.35);
+}
+.agency-credit .a-label{color:var(--muted);font-weight:600;font-size:.68rem;
+  text-transform:uppercase;letter-spacing:1px}
+.agency-credit .a-name{
+  background:linear-gradient(90deg,#ffc93c,#00e676,#ffc93c);
+  background-size:200% auto;
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  animation:shine 3s linear infinite;
+  font-weight:900;font-size:.82rem;letter-spacing:.8px}
+@keyframes shine{0%{background-position:0% center}100%{background-position:200% center}}
+.agency-credit .a-arrow{
+  display:inline-block;color:#ffc93c;font-weight:900;
+  transition:transform .25s ease}
+.agency-credit:hover .a-arrow{transform:translate(3px,-3px)}
+
 @media (max-width:640px){
   .nav-inner{padding:8px 14px;gap:8px}
   .brand .logo-nav{width:38px;height:38px}
@@ -294,7 +325,7 @@ footer .brand-f{font-weight:800;color:#ffc93c;letter-spacing:.5px;margin-bottom:
 
       <div class="brand-text">
         <span class="brand-name">GUJARATI TRADER · JIGA BHAI</span>
-        <!-- ✅ 3 Creative Motive Tags under brand name -->
+        <!-- 3 Creative Motive Tags under brand name -->
         <div class="brand-tags">
           <span class="tag tag-green">📈 Free Analysis</span>
           <span class="tag tag-gold">⚡ Daily Calls</span>
@@ -376,7 +407,7 @@ footer .brand-f{font-weight:800;color:#ffc93c;letter-spacing:.5px;margin-bottom:
       <span class="grad">JIGA BHAI</span>
     </h1>
 
-    <!-- ✅ 2 TG JOIN BUTTONS ABOVE "Free Stock Market Analysis" TEXT -->
+    <!-- 2 TG JOIN BUTTONS ABOVE "Free Stock Market Analysis" TEXT -->
     <div class="hero-btns">
       <a href="https://t.me/+rmWtGDiqrMY4NTdl" target="_blank" rel="noopener noreferrer"
          class="btn-join btn-big blink">✈️ Join Telegram Channel</a>
@@ -480,6 +511,15 @@ footer .brand-f{font-weight:800;color:#ffc93c;letter-spacing:.5px;margin-bottom:
     purpose ke liye hai. Koi bhi trading decision lene se pehle apna research karein aur apne financial advisor se
     consult karein. Past performance future results ki guarantee nahi deta.
   </div>
+
+  <!-- ✅ NR ADD AGENCY CREDIT LINK -->
+  <a href="https://gujaratijiga.vercel.app/" target="_blank" rel="noopener noreferrer"
+     class="agency-credit" aria-label="Website by NR ADD AGENCY">
+    <span class="a-label">Website by</span>
+    <span class="a-name">NR ADD AGENCY</span>
+    <span class="a-arrow">↗</span>
+  </a>
+
   <div>© 2025 Gujarati Trader Jiga Bhai · All Rights Reserved</div>
 </footer>
 
